@@ -19,7 +19,7 @@
 			"com.wailali01.diamond_feed.DiamondApple"
 		],
 		"fabric-datagen": [
-			"com.waliali01.diamond_feed.DiamondAppleDataGenerator"
+			"com.wailali01.diamond_feed.DiamondAppleDataGenerator"
 		]
 	},
 	"mixins": [

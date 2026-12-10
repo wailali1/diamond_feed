@@ -5,6 +5,13 @@
   "item.diamond_feed.diamond_melon_slice": "Diamond Melon Slice",
   "item.diamond_feed.debris_melon_slice" : "Netherite Scrap Melon Slice",
 
+  "item.diamond_feed.golden_beef" : "Raw Golden Beef",
+  "item.diamond_feed.diamond_beef" : "Raw Diamond Beef",
+  "item.diamond_feed.golden_cooked_beef" : "Golden Steak",
+  "item.diamond_feed.diamond_cooked_beef" : "Diamond Steak",
+
+
+
   "item.diamond_feed.diamond_apple": "Diamond Apple",
   "item.diamond_feed.diamond_carrot": "Diamond Carrot",
 

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    ".#.",
+    "#C#",
+    ".#."
+  ],
+  "key": {
+    ".": "minecraft:gold_nugget",
+    "#": "diamond_feed:debris_nugget",
+    "C": "minecraft:carrot"
+  },
+  "result": {
+    "id": "diamond_feed:netherite_carrot"
+  }
+}

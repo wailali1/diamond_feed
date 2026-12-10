@@ -1,8 +1,45 @@
 {
   "item.diamond_feed.diamond_nugget": "Diamond Nugget",
+  "item.diamond_feed.debris_nugget": "Netherite Scrap Nugget",
+
+  "item.diamond_feed.diamond_melon_slice": "Diamond Melon Slice",
+  "item.diamond_feed.debris_melon_slice" : "Netherite Scrap Melon Slice",
 
   "item.diamond_feed.diamond_apple": "Diamond Apple",
   "item.diamond_feed.diamond_carrot": "Diamond Carrot",
 
-  "itemgroup.diamond_feed.diamond_food_items": "Diamond Food Items"
+  "item.diamond_feed.debris_apple": "Netherite Scrap Apple",
+  "item.diamond_feed.debris_carrot": "Netherite Scrap Carrot",
+  "item.diamond_feed.debris_carrot_cooked": "Cooked Netherite Scrap Carrot",
+
+  "item.diamond_feed.netherite_apple": "Netherite Apple",
+  "item.diamond_feed.netherite_carrot": "Netherite Carrot",
+
+  "creativemodetab.diamond_feed.diamond_food_items": "Diamond Food Items",
+
+  "item.minecraft.potion.effect.master_healing": "Master Healing Potion",
+  "item.minecraft.splash_potion.effect.master_healing": "Master Healing Splash Potion",
+  "item.minecraft.lingering_potion.effect.master_healing": "Master Healing Lingering Potion",
+  "item.minecraft.tipped_arrow.effect.master_healing": "Arrow of Master Healing",
+
+  "item.minecraft.potion.effect.master_healing_ii": "Master Healing Potion II",
+  "item.minecraft.splash_potion.effect.master_healing_ii": "Master Healing Splash Potion II",
+  "item.minecraft.lingering_potion.effect.master_healing_ii": "Master Healing Lingering Potion II",
+  "item.minecraft.tipped_arrow.effect.master_healing_ii": "Arrow of Master Healing II",
+
+  "item.minecraft.potion.effect.master_healing_iii": "Master Healing Potion III",
+  "item.minecraft.splash_potion.effect.master_healing_iii": "Master Healing Splash Potion III",
+  "item.minecraft.lingering_potion.effect.master_healing_iii": "Master Healing Lingering Potion III",
+  "item.minecraft.tipped_arrow.effect.master_healing_iii": "Arrow of Master Healing III",
+
+  "item.minecraft.potion.effect.master_multipe_power": "Master of Multiple Power Potion",
+  "item.minecraft.splash_potion.effect.master_multipe_power": "Master of Multiple Power Splash Potion",
+  "item.minecraft.lingering_potion.effect.master_multipe_power": "Master of Multiple Power Lingering Potion",
+  "item.minecraft.tipped_arrow.effect.master_multipe_power": "Arrow of Multiple Power Potion",
+
+  "item.minecraft.potion.effect.master_multipe_power_ii": "Master of Multiple Power Potion II",
+  "item.minecraft.splash_potion.effect.master_multipe_power_ii": "Master of Multiple Power Splash Potion II",
+  "item.minecraft.lingering_potion.effect.master_multipe_power_ii": "Master of Multiple Power Lingering Potion II",
+  "item.minecraft.tipped_arrow.effect.master_multipe_power_ii": "Arrow of Multiple Power II"
+
 }

@@ -17,9 +17,20 @@ public class ModCreativeModeTabs {
             FabricCreativeModeTab.builder().icon(() -> new ItemStack(ModItems.DIAMOND_APPLE))
                     .title(Component.translatable("creativemodetab.diamond_feed.diamond_food_items"))
                     .displayItems((parameters, output) -> {
-                        output.accept(ModItems.DIAMOND_CARROT);
                         output.accept(ModItems.DIAMOND_APPLE);
+                        output.accept(ModItems.DIAMOND_CARROT);
                         output.accept(ModItems.DIAMOND_NUGGET);
+                        output.accept(ModItems.DIAMOND_MELON_SLICE);
+
+                        output.accept(ModItems.DEBRIS_APPLE);
+                        output.accept(ModItems.DEBRIS_CARROT);
+                        output.accept(ModItems.DEBRIS_CARROT_COOKED);
+                        output.accept(ModItems.DEBRIS_NUGGET);
+                        output.accept(ModItems.DEBRIS_MELON_SLICE);
+
+                        output.accept(ModItems.NETHERITE_APPLE);
+                        output.accept(ModItems.NETHERITE_CARROT);
+
 
 
 

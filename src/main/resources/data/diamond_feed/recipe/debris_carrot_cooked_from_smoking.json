@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "experience": 3,
+  "cookingtime": 100,
+  "ingredient": "diamond_feed:debris_carrot",
+  "result": {
+    "id": "diamond_feed:debris_carrot_cooked"
+  }
+}

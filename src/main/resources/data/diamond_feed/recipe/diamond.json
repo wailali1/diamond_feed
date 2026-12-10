@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "diamond_feed:diamond_nugget"
+  },
+  "result": {
+    "id": "minecraft:diamond"
+  }
+}

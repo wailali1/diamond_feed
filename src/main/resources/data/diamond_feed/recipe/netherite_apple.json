@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "=#=",
+    "#A#",
+    "=#="
+  ],
+  "key": {
+    "=": "minecraft:gold_ingot",
+    "#": "minecraft:netherite_scrap",
+    "A": "minecraft:apple"
+  },
+  "result": {
+    "id": "daimond_feed:netherite_apple"
+  }
+}

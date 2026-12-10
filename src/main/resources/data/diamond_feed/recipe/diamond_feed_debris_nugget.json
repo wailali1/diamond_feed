@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": "minecraft:netherite_scrap"
+  },
+  "result": {
+    "id": "diamond_feed:debris_nugget",
+    "count": 9
+  }
+}

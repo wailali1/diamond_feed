@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": "diamond_feed:debris_nugget",
+    "C": "minecraft:carrot"
+  },
+  "result": {
+    "id": "diamond_feed:debris_carrot"
+  }
+}

@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "com.example.diamond_feed.mixin",
+	"package": "com.wailali01.diamond_feed.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
 		"ExampleMixin"

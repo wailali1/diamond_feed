@@ -1,5 +1,5 @@
 {
-  "model":{
+  "model": {
     "type": "minecraft:model",
     "model": "diamond_feed:item/diamond_melon_slice"
   }

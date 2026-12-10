@@ -1,6 +1,6 @@
-package com.example.diamond_feed.Item;
+package com.wailali01.diamond_feed.Item;
 
-import com.example.diamond_feed.DiamondApple;
+import com.wailali01.diamond_feed.DiamondApple;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -22,6 +22,14 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.DIAMOND_NUGGET);
                         output.accept(ModItems.DIAMOND_MELON_SLICE);
 
+                        output.accept(ModItems.DEBRIS_APPLE);
+                        output.accept(ModItems.DEBRIS_CARROT);
+                        output.accept(ModItems.DEBRIS_CARROT_COOKED);
+                        output.accept(ModItems.DEBRIS_NUGGET);
+                        output.accept(ModItems.DEBRIS_MELON_SLICE);
+
+                        output.accept(ModItems.NETHERITE_APPLE);
+                        output.accept(ModItems.NETHERITE_CARROT);
 
 
                     }).build());
